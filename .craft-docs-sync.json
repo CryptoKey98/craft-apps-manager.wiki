@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "repository": "CryptoKey98/craft-apps-manager",
+  "source_commit": "3c5f4e6a325ad9641e5dc3c09548ab37fea9408e",
+  "files": {
+    "Architecture-installations.md": "df42b028adaa3be373565f324861c18796fa4ac5c0bbcbeb0b7f0b88d51977d7",
+    "Architecture-operations.md": "105e0f22a18137bf9ed453282be9e54cb6189cc8f068a07a3557199ce18c3ef7",
+    "Building-and-testing.md": "82be6ee9af4a1180ea150694bdfefb68e578ce019c41e9454cbf66c36b9734ad",
+    "Changelog.md": "b70a55918057237d8eeab7c0adee54eaa8f5fac109127f9f44827961b8178734",
+    "Getting-started.md": "66c101d0f7cd979e80eaa4e2c488093c9f97a77357e24ba6c8615b5d612364e8",
+    "Home.md": "2fdf8fb10b7c64e30fe80ccd53df9781f92a99a4a2593e63002a569ada714fd1",
+    "Linux-batch-approval.md": "0c7cc0ae9456cb53085d181a9421cb3e32fdfe54695bf6193bf01b999190eddc",
+    "Linux.md": "9ced4e44fe6156d694fa1e5b23eab01c2b3b185197599d8659c42e7e39216397",
+    "Production-catalog.md": "28ff42a3099a750ead25418607ce86bbf4b3121a593453c7a01e352d81b81b32",
+    "Releases.md": "eac7ff4a15b028dd3b458210ad5dd8ee6a65183f968de83f79ee40765282a27b",
+    "Updater-operations.md": "cac845184d8835029c576125809e960cf333b808826bd935cf9f11aeccc204fe",
+    "Using-the-manager.md": "f082fbc2c6dd62aa4488ef9e8d6ce6c72bbe4f1d8496c9d0c88aeea0917b6af6",
+    "Windows-batch-approval.md": "c0734b5face98a9269a81884472d9ec4abc3ed8155bcc51a0bccc2207b2016ba",
+    "Windows-packaging.md": "d4fcadcfb0c02625da12808b5f54b489b806eb46e9d9383570dddfdba440fe40",
+    "_Footer.md": "f1cf4f4287585ea8def9a31782794089e1dfa6086fece761cf3cd30706ffff98",
+    "_Sidebar.md": "e3c11d1216eae0f805cd1409f35449d2ff16f8f1c69c2f2a945322e4526de3f3",
+    "images/activity.png": "485dc1a9ad93c04c5e3a52a7abd71d5d771a0255057c42f2fbaae67f00f9cdb1",
+    "images/app-selection.png": "f3d54889fb17028a12fd84461f724e0b0aaa9dcdb6500c520fc605e297fc6d1c",
+    "images/builder.png": "7cbef9a0e878e772e9aefa784b919b09e3c87294bdbf1feba2830cad6b0ad636",
+    "images/icon.png": "503d296cd2d57e33123b0d92521b93a9545ace65342b2731756d4123350e257f",
+    "images/install.png": "2157c66e2ccc31c8e661f2f574a5cbd79b327081f695ddf75e927ff970877f13",
+    "images/main.png": "8fdc8f46d1e48f86c32b0df9fd2c9f6438320ea27775a295905eebfd418b3b41",
+    "images/overview.png": "81f49b74d709a595e2d68a9275de1ebe39f8707378fe35a71be8b017dc267dc8",
+    "images/settings.png": "c692bd30939ba8cf84bd69a4f2617e604942f100b224e8f4efab0d80fd5bff89",
+    "macOS.md": "500f376cbbf5d70638c853f901f96b1b1b97004f052d334ee3820482e01590b5"
+  }
+}
