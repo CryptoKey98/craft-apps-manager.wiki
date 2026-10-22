@@ -30,4 +30,4 @@ Do not copy the MSI marker into a portable package. The manager never replaces M
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/3c5f4e6a325ad9641e5dc3c09548ab37fea9408e/docs/development/windows-packaging.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/docs/development/windows-packaging.md)

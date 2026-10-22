@@ -8,7 +8,7 @@ Install, update, launch, and build Storytold Craft apps in one place. Manage mul
 
 Available for **Windows, Linux, and macOS**. This is an independent community project, not an official Storytold or Adobe application.
 
-**[Download](https://github.com/CryptoKey98/craft-apps-manager/releases/latest)** · [Documentation](https://github.com/CryptoKey98/craft-apps-manager/wiki/Home) · [Changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) · [Report a problem](https://github.com/CryptoKey98/craft-apps-manager/issues)
+**[Download](https://github.com/CryptoKey98/craft-apps-manager/releases/latest)** · [Documentation](https://github.com/CryptoKey98/craft-apps-manager/wiki) · [Changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) · [Report a problem](https://github.com/CryptoKey98/craft-apps-manager/issues)
 
 Version **1.0.0** includes signed manager updates, compatibility updates with fewer prompts, and Linux TAR.GZ and macOS DMG downloads. See the [changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) for the full release notes.
 
@@ -112,8 +112,8 @@ See [Building and testing](https://github.com/CryptoKey98/craft-apps-manager/wik
 
 ## License
 
-[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/3c5f4e6a325ad9641e5dc3c09548ab37fea9408e/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/3c5f4e6a325ad9641e5dc3c09548ab37fea9408e/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
+[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/3c5f4e6a325ad9641e5dc3c09548ab37fea9408e/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/README.md)

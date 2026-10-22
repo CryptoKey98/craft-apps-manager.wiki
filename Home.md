@@ -40,8 +40,8 @@ Older links directly under `docs/` remain as short redirects to these guides.
 
 ## Editing and wiki previews
 
-These files are the maintained source for the planned GitHub Wiki mirror. Make corrections here so the repository and wiki do not become two separate sets of instructions. See [Wiki documentation preview](https://github.com/CryptoKey98/craft-apps-manager/wiki/Building-and-testing#wiki-documentation-preview) to generate and test the local preview. Public syncing is not enabled yet.
+These files are the maintained source for the GitHub Wiki mirror. Make corrections here so the repository and wiki do not become two separate sets of instructions. See [Wiki documentation preview](https://github.com/CryptoKey98/craft-apps-manager/wiki/Building-and-testing#wiki-documentation-preview) to generate and test changes locally. The documentation workflow publishes approved changes from main when wiki syncing is enabled.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/3c5f4e6a325ad9641e5dc3c09548ab37fea9408e/docs/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/docs/README.md)
