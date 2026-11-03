@@ -2,6 +2,10 @@
 
 # Changelog
 
+## Unreleased
+
+- Move newly discovered apps to the top once when upgrading from older Managers, while preserving later sidebar and Home sorting.
+
 ## 1.1.0
 
 - Keep one previous version per installation for rollback after supported updates and downgrades.
@@ -295,4 +299,4 @@ First release: app and source updates, Windows installers and portable ZIPs, sou
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/31644e01152d8c84562deeb7b6801ac3da084b6c/CHANGELOG.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b04b986f5d46c2a53fd52c8aa12ebbb4f14ee628/CHANGELOG.md)

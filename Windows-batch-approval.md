@@ -17,4 +17,4 @@ Automated tests cover enabled defaults and saved opt-out, installer-only eligibi
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/31644e01152d8c84562deeb7b6801ac3da084b6c/docs/architecture/windows-batch-admin.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b04b986f5d46c2a53fd52c8aa12ebbb4f14ee628/docs/architecture/windows-batch-admin.md)
