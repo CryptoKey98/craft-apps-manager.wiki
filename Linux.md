@@ -85,8 +85,8 @@ Close-to-tray needs a usable tray host and an X11/XWayland window. Some GNOME de
 - x86 launch tests used multilib on 64-bit systems; native 32-bit systems and Linux ARM64 have not been qualified.
 - Profile deletion is disabled where app profile locations have not been verified.
 
-For app actions, backups, builds, and troubleshooting, see [Using the manager](https://github.com/CryptoKey98/craft-apps-manager/wiki/Using-the-manager) and the [documentation index](https://github.com/CryptoKey98/craft-apps-manager/wiki/Home).
+For app actions, rollback, builds, and troubleshooting, see [Using the manager](https://github.com/CryptoKey98/craft-apps-manager/wiki/Using-the-manager) and the [documentation index](https://github.com/CryptoKey98/craft-apps-manager/wiki/Home).
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/docs/user-guide/linux.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/31644e01152d8c84562deeb7b6801ac3da084b6c/docs/user-guide/linux.md)

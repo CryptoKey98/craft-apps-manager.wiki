@@ -17,6 +17,7 @@
 **Publish and maintain**
 
 - [Releases](https://github.com/CryptoKey98/craft-apps-manager/wiki/Releases)
+- [App-release catalog](https://github.com/CryptoKey98/craft-apps-manager/wiki/App-release-catalog)
 - [Updater operations](https://github.com/CryptoKey98/craft-apps-manager/wiki/Updater-operations)
 - [Production catalog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Production-catalog)
 

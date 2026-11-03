@@ -9,7 +9,7 @@ Choose a guide for what you want to do. Downloaded releases do not require a Rus
 | Guide | What you will find |
 | --- | --- |
 | [Quick start](https://github.com/CryptoKey98/craft-apps-manager/wiki/Getting-started#get-started) | Downloads, package choices, and first launch |
-| [Using the manager](https://github.com/CryptoKey98/craft-apps-manager/wiki/Using-the-manager) | Installations, updates, Activity, custom apps, builds, backups, and storage |
+| [Using the manager](https://github.com/CryptoKey98/craft-apps-manager/wiki/Using-the-manager) | Installations, updates, Activity, custom apps, builds, rollback, and storage |
 | [Linux](https://github.com/CryptoKey98/craft-apps-manager/wiki/Linux) | Native packages, portable archives, tray behavior, and required tools |
 | [macOS](https://github.com/CryptoKey98/craft-apps-manager/wiki/macOS) | DMG and ZIP setup, first-launch approval, updates, and recovery |
 | [Changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) | Changes in each release |
@@ -26,6 +26,7 @@ Choose a guide for what you want to do. Downloaded releases do not require a Rus
 | Guide | What you will find |
 | --- | --- |
 | [Release preparation](https://github.com/CryptoKey98/craft-apps-manager/wiki/Releases) | Version preparation, CI, publication, revisions, and catalog-only recovery |
+| [App-release catalog](https://github.com/CryptoKey98/craft-apps-manager/wiki/App-release-catalog) | Supported-app release metadata, automatic enrollment, and discovery dates |
 | [Updater operations](https://github.com/CryptoKey98/craft-apps-manager/wiki/Updater-operations) | Configuration, signing, hosting, renewal, and recovery rules |
 | [Production catalog inputs](https://github.com/CryptoKey98/craft-apps-manager/wiki/Production-catalog) | Checked-in policy files and production configuration |
 
@@ -44,4 +45,4 @@ These files are the maintained source for the GitHub Wiki mirror. Make correctio
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/803eaf7bd80ac8dda54c1aa07565575351f22c3a/docs/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/31644e01152d8c84562deeb7b6801ac3da084b6c/docs/README.md)
