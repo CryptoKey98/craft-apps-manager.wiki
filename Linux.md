@@ -89,4 +89,4 @@ For app actions, rollback, builds, and troubleshooting, see [Using the manager](
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b4ded1d39236f04321f9324e643d5e67e7103dc9/docs/user-guide/linux.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/de2b0eb0b94ceeed4ef7ab1e9031a0fd8951b9ec/docs/user-guide/linux.md)
