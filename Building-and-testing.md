@@ -208,4 +208,4 @@ Only the publication job receives the credential, through its environment. It se
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b04b986f5d46c2a53fd52c8aa12ebbb4f14ee628/docs/development/building.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/dbaca6801736b2bfd25840423c23f51eeb7599d9/docs/development/building.md)
