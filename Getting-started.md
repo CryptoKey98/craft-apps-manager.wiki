@@ -112,8 +112,8 @@ See [Building and testing](https://github.com/CryptoKey98/craft-apps-manager/wik
 
 ## License
 
-[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/dbaca6801736b2bfd25840423c23f51eeb7599d9/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/dbaca6801736b2bfd25840423c23f51eeb7599d9/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
+[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/b4ded1d39236f04321f9324e643d5e67e7103dc9/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/b4ded1d39236f04321f9324e643d5e67e7103dc9/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/dbaca6801736b2bfd25840423c23f51eeb7599d9/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b4ded1d39236f04321f9324e643d5e67e7103dc9/README.md)

@@ -302,4 +302,4 @@ First release: app and source updates, Windows installers and portable ZIPs, sou
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/dbaca6801736b2bfd25840423c23f51eeb7599d9/CHANGELOG.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b4ded1d39236f04321f9324e643d5e67e7103dc9/CHANGELOG.md)

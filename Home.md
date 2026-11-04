@@ -45,4 +45,4 @@ These files are the maintained source for the GitHub Wiki mirror. Make correctio
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/dbaca6801736b2bfd25840423c23f51eeb7599d9/docs/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/b4ded1d39236f04321f9324e643d5e67e7103dc9/docs/README.md)
