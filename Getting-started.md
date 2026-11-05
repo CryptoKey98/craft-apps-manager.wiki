@@ -1,6 +1,10 @@
 <!-- Generated from repository documentation; edit the source file. -->
 
-# <img src="https://raw.githubusercontent.com/wiki/CryptoKey98/craft-apps-manager/images/icon.png" width="70" alt="Craft Apps Manager icon"> Craft Apps Manager 
+<h1>
+  <img src="https://raw.githubusercontent.com/wiki/CryptoKey98/craft-apps-manager/images/icon.png" width="75" alt="Craft Apps Manager icon" align="absmiddle">
+  Craft Apps Manager
+</h1>
+
 
 Install, update, launch, and build Storytold Craft apps in one place. Manage multiple installations, follow progress in Activity, and add supported desktop apps from GitHub.
 
@@ -110,8 +114,8 @@ See [Building and testing](https://github.com/CryptoKey98/craft-apps-manager/wik
 
 ## License
 
-[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/daf219eb24fc635eb51769984c7da5f14f3a4171/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/daf219eb24fc635eb51769984c7da5f14f3a4171/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
+[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/daf219eb24fc635eb51769984c7da5f14f3a4171/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/README.md)

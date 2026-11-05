@@ -173,4 +173,4 @@ Libraries from older managers import `settings.json` into `installations.json` w
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/daf219eb24fc635eb51769984c7da5f14f3a4171/docs/user-guide/using-the-manager.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/docs/user-guide/using-the-manager.md)
