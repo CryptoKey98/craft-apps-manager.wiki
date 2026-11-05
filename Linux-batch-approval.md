@@ -34,4 +34,4 @@ still require a manual test. No package installations are performed by unit test
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/de2b0eb0b94ceeed4ef7ab1e9031a0fd8951b9ec/docs/architecture/linux-batch-admin.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/daf219eb24fc635eb51769984c7da5f14f3a4171/docs/architecture/linux-batch-admin.md)

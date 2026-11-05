@@ -41,4 +41,4 @@ If packages are already public and only catalog publication failed, fix and vali
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/de2b0eb0b94ceeed4ef7ab1e9031a0fd8951b9ec/update-service/catalog/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/daf219eb24fc635eb51769984c7da5f14f3a4171/update-service/catalog/README.md)
