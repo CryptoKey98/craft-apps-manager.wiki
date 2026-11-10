@@ -12,7 +12,7 @@ Available for **Windows, Linux, and macOS**. This is an independent community pr
 
 **[Download](https://github.com/CryptoKey98/craft-apps-manager/releases/latest)** · [Documentation](https://github.com/CryptoKey98/craft-apps-manager/wiki) · [Changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) · [Report a problem](https://github.com/CryptoKey98/craft-apps-manager/issues)
 
-Version **1.1.0** includes app rollback, consistent settings saves, safer migration, clearer GitHub activity, and faster installation choices. It also introduces an optional signed app-release catalog and SolidCraft discovery. See the [changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) for the full release notes.
+Version **1.1.1** includes smoother scrolling, more efficient automatic update checks, and version lists that stay in sync when GitHub finds a newer release. See the [changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) for the full release notes.
 
 ![PhotoCraft's page in Craft Apps Manager](https://raw.githubusercontent.com/wiki/CryptoKey98/craft-apps-manager/images/main.png?v=0.8.0)
 
@@ -102,7 +102,7 @@ Install stable Rust and your platform's prerequisites, then run from the reposit
 cargo build --release --locked --bin craft-apps-manager
 ```
 
-**This builds the default GitHub-only updater.** For the official service updater on Windows:
+**This builds the default GitHub-only updater with the app-release catalog disabled.** For the official service updater and enabled app-release catalog on Windows:
 
 ```powershell
 python scripts/lib/updater_config.py build --config updater.production.toml --target-os windows
@@ -114,8 +114,8 @@ See [Building and testing](https://github.com/CryptoKey98/craft-apps-manager/wik
 
 ## License
 
-[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
+[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/376f342b3aa4b74cc1197e1348afc4db52a09938/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/376f342b3aa4b74cc1197e1348afc4db52a09938/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/490d90261943304a8e6ea73de337d75f21ba823e/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/376f342b3aa4b74cc1197e1348afc4db52a09938/README.md)
