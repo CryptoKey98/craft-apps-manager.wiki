@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 1.1.2
+
+- Reduce CPU use when scrolling Home and the sidebar by reusing app lists and update status between frames.
+- Use a new graphics renderer with an automatic OpenGL fallback if graphics initialization fails.
+- Recognize supported Craft apps that update themselves, so the Manager can show the installed version and remove outdated update badges.
+- Add MailCraft to app discovery.
+
 ## 1.1.1
 
 - Optionally compress portable rollback versions to save space, and remove retained rollback versions together from Settings.
@@ -312,4 +319,4 @@ First release: app and source updates, Windows installers and portable ZIPs, sou
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/2784a1ecb939350ad26ae202d954ec2fe7eb78b6/CHANGELOG.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/a944ccb7a1ac98c3db67a09644fb2e9fc0aac79a/CHANGELOG.md)

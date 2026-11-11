@@ -60,6 +60,8 @@ New portable libraries use `data` beside the executable. Native installations us
 
 Choose each app's available format and architecture in its installation dialog. AppImages run in extraction mode, so FUSE is not required. Installer mode uses the distribution's native package family; DEB and RPM are not installed on Arch. Upstream apps must publish the selected format.
 
+The Manager uses `unsquashfs` to detect when a supported AppImage updates itself. The DEB, RPM, and Arch packages pull in `squashfs-tools` automatically. If you use the portable Manager, install `squashfs-tools` with your distribution's package manager to enable this detection. When the tool or version metadata is unavailable, the Manager keeps the last known version.
+
 Custom native packages need inspection tools:
 
 | Package | Tools used |
@@ -89,4 +91,4 @@ For app actions, rollback, builds, and troubleshooting, see [Using the manager](
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/2784a1ecb939350ad26ae202d954ec2fe7eb78b6/docs/user-guide/linux.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/a944ccb7a1ac98c3db67a09644fb2e9fc0aac79a/docs/user-guide/linux.md)

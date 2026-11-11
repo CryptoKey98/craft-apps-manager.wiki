@@ -12,7 +12,7 @@ Available for **Windows, Linux, and macOS**. This is an independent community pr
 
 **[Download](https://github.com/CryptoKey98/craft-apps-manager/releases/latest)** · [Documentation](https://github.com/CryptoKey98/craft-apps-manager/wiki) · [Changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) · [Report a problem](https://github.com/CryptoKey98/craft-apps-manager/issues)
 
-Version **1.1.1** includes smoother scrolling, more efficient automatic update checks, and version lists that stay in sync when GitHub finds a newer release. See the [changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) for the full release notes.
+Version **1.1.2** includes more efficient scrolling, an automatic graphics fallback, and better detection when a Craft app updates itself. See the [changelog](https://github.com/CryptoKey98/craft-apps-manager/wiki/Changelog) for the full release notes.
 
 ![PhotoCraft's page in Craft Apps Manager](https://raw.githubusercontent.com/wiki/CryptoKey98/craft-apps-manager/images/main.png?v=0.8.0)
 
@@ -114,8 +114,8 @@ See [Building and testing](https://github.com/CryptoKey98/craft-apps-manager/wik
 
 ## License
 
-[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/2784a1ecb939350ad26ae202d954ec2fe7eb78b6/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/2784a1ecb939350ad26ae202d954ec2fe7eb78b6/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
+[MIT](https://github.com/CryptoKey98/craft-apps-manager/blob/a944ccb7a1ac98c3db67a09644fb2e9fc0aac79a/LICENSE). Third-party components and artwork have their own notices in [THIRD-PARTY-NOTICES.txt](https://github.com/CryptoKey98/craft-apps-manager/blob/a944ccb7a1ac98c3db67a09644fb2e9fc0aac79a/THIRD-PARTY-NOTICES.txt) and the relevant asset folders.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/2784a1ecb939350ad26ae202d954ec2fe7eb78b6/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/a944ccb7a1ac98c3db67a09644fb2e9fc0aac79a/README.md)
