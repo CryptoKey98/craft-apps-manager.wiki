@@ -93,7 +93,7 @@ The app-release catalog is separate from the signed Manager update catalog and i
 
 External scheduling is a separate deployment, with its source and operational instructions maintained outside this repository. Older Managers use a 30-minute catalog freshness limit; reducing publication frequency can make them fall back to GitHub more often. The 1.1.1 client accepts each app's successful observation for up to 24 hours and checks GitHub directly for a manual update check.
 
-Coordinate any external scheduler change separately from publication, and keep the daily GitHub fallback enabled. Verify actual successful publications and their signed metadata after a scheduling change. A merged workflow or a successful local test does not deploy an external service.
+Coordinate external scheduler changes separately from publication. Verify the dispatched workflow succeeds and its signed metadata reaches the hosted feed after a scheduling change.
 
 ## Confirm publication
 
@@ -110,4 +110,4 @@ The release tool itself never commits, pushes, tags, uploads, or publishes.
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/376f342b3aa4b74cc1197e1348afc4db52a09938/docs/development/releases.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/2784a1ecb939350ad26ae202d954ec2fe7eb78b6/docs/development/releases.md)
