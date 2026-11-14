@@ -9,8 +9,8 @@ For maintainers editing update policy. Start with [Release preparation](https://
 | File | Purpose |
 | --- | --- |
 | `standby.json` | Bootstrap records for published 0.9.0 packages, with no routes; not the current production policy |
-| `release-1.1.2.json` | Next release policy: package identities, supported layouts, and update routes for 1.1.2 |
-| `release-1.0.0.json`, `release-1.1.0.json`, `release-1.1.1.json` | Previous release policy inputs, retained for reference |
+| `release-1.1.3.json` | Next release policy: package identities, supported layouts, and update routes for 1.1.3 |
+| `release-1.0.0.json`, `release-1.1.0.json`, `release-1.1.1.json`, `release-1.1.2.json` | Previous release policy inputs, retained for reference |
 | `supported-clients.json` | Client profiles checked with the actual Rust router before signing |
 | `../../updater.production.toml` | Official build, publication, hosting, mirror, and renewal configuration |
 
@@ -42,4 +42,4 @@ If packages are already public and only catalog publication failed, fix and vali
 
 ---
 
-[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/a944ccb7a1ac98c3db67a09644fb2e9fc0aac79a/update-service/catalog/README.md)
+[Edit this page in the source repository](https://github.com/CryptoKey98/craft-apps-manager/blob/80d490007df886e7dd78ea88e3ba26d51a4cc1c2/update-service/catalog/README.md)
